@@ -40,3 +40,4 @@ async function apagarMusica(id) {
 
     window.location.reload()
 }
+
